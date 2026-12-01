@@ -43,7 +43,7 @@ This pattern demonstrates a complete multi-agent architecture where **two Google
 ## 📁 Project Structure
 
 ```
-pattern/a2a-2/
+pattern-2/agentic-pattern/a2a-pattern/a2a-2/
 ├── .env                          # Gemini API Key & model configuration
 ├── pyproject.toml                # UV project configuration and dependencies
 ├── README.md                     # Documentation
@@ -78,11 +78,11 @@ GOOGLE_API_KEY=your_api_key_here
 
 From the repository root:
 ```bash
-uv run adk web --a2a --port=8000 pattern/a2a-2
+uv run adk web --a2a --port=8000 pattern-2/agentic-pattern/a2a-pattern/a2a-2
 ```
 Or run the launcher script:
 ```bash
-uv run python pattern/a2a-2/run_web.py
+uv run python pattern-2/agentic-pattern/a2a-pattern/a2a-2/run_web.py
 ```
 
 You will see:
@@ -110,7 +110,7 @@ ADK Web Server started at http://127.0.0.1:8000
 While the ADK Web server is running, execute in another terminal:
 ```bash
 # Default prompt
-uv run python pattern/a2a-2/example.py
+uv run python pattern-2/agentic-pattern/a2a-pattern/a2a-2/example.py
 
 
 ---
@@ -156,7 +156,7 @@ remote_agent = registry.create_remote_agent("math_agent")
 ```
 
 # Custom prompt
-uv run python pattern/a2a-2/example.py "What is 125 multiplied by 4? Use math_agent."
+uv run python pattern-2/agentic-pattern/a2a-pattern/a2a-2/example.py "What is 125 multiplied by 4? Use math_agent."
 ```
 
 ### Option 3: Inspect the A2A Agent Card Directly
@@ -168,6 +168,6 @@ curl http://localhost:8000/a2a/math_agent/.well-known/agent-card.json
 ### Option 4: Run Unit Tests
 
 ```bash
-cd pattern/a2a-2 && uv run pytest
+cd pattern-2/agentic-pattern/a2a-pattern/a2a-2 && uv run pytest
 ```
 

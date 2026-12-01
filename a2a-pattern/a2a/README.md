@@ -45,7 +45,7 @@ From the repository root:
 uv run __main__.py
 ```
 
-Or from inside `pattern/a2a`:
+Or from inside `pattern-2/agentic-pattern/a2a-pattern/a2a`:
 ```bash
 uv run __main__.py --host localhost --port 10007
 ```
@@ -60,10 +60,10 @@ uv run __main__.py --host localhost --port 10007
 2. Execute a query with the client:
    ```bash
    # Default query
-   uv run python pattern/a2a/example.py
+   uv run python pattern-2/agentic-pattern/a2a-pattern/a2a/example.py
 
    # Custom query
-   uv run python pattern/a2a/example.py "What are your core capabilities?"
+   uv run python pattern-2/agentic-pattern/a2a-pattern/a2a/example.py "What are your core capabilities?"
    ```
 
 
