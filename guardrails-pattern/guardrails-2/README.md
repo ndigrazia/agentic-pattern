@@ -60,7 +60,7 @@ The Guardrail Agent and validation callback always output decisions in structure
 ## 📁 Project Structure
 
 ```
-pattern/guardrails-2/
+pattern/guardrails-pattern/guardrails-2/
 ├── .env                              # API Key and Gemini model configuration
 ├── pyproject.toml                    # Dependencies (google-adk, google-genai, etc.)
 ├── README.md                         # Documentation

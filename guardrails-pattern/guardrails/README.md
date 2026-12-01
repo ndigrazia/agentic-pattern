@@ -63,7 +63,7 @@ The implementation is compatible with both CLI runners and the native **Google A
 ## 📂 Project Structure
 
 ```
-pattern/guardrails/
+pattern/guardrails-pattern/guardrails/
 ├── .env                          # Local credentials & Gemini model configuration
 ├── pyproject.toml                # UV package dependencies and configurations
 ├── README.md                     # Comprehensive architecture and usage guide
