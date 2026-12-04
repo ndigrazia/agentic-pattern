@@ -1,0 +1,149 @@
+{
+  "metadata": {
+    "tracker_version": "1.0.0",
+    "generated_at": "2026-12-04T15:00:22.900109+00:00",
+    "file_path": "/home/ollama/python/pattern-3/agentic-pattern/evaluation-monitoring/token/token_metrics.json"
+  },
+  "summary": {
+    "total_queries": 9,
+    "total_input_tokens": 7256,
+    "total_output_tokens": 127,
+    "total_tokens": 7383,
+    "avg_input_tokens": 806.22,
+    "avg_output_tokens": 14.11,
+    "avg_total_tokens": 820.33,
+    "total_estimated_cost_usd": 0.00058229,
+    "last_record": {
+      "record_id": "326bf476",
+      "timestamp": "2026-12-04T15:00:22.899979+00:00",
+      "session_id": "661ee454-2d01-40f8-9863-0fcb76d80872",
+      "query_preview": "Aqu\u00ed tienes el historial reciente de uso de tokens:",
+      "model_name": "gemini-2.5-flash",
+      "input_tokens": 1357,
+      "output_tokens": 10,
+      "total_tokens": 1367,
+      "cached_tokens": 0,
+      "thoughts_tokens": 0,
+      "estimated_cost_usd": 0.00010477
+    }
+  },
+  "records": [
+    {
+      "record_id": "c469d602",
+      "timestamp": "2026-12-04T14:56:30.110952+00:00",
+      "session_id": "test-sess-e681dd",
+      "query_preview": "Your token metrics have been successfully reset.",
+      "model_name": "gemini-2.5-flash",
+      "input_tokens": 1062,
+      "output_tokens": 8,
+      "total_tokens": 1070,
+      "cached_tokens": 0,
+      "thoughts_tokens": 0,
+      "estimated_cost_usd": 8.205e-05
+    },
+    {
+      "record_id": "a7340933",
+      "timestamp": "2026-12-04T14:57:02.882698+00:00",
+      "session_id": "49106dd0-82f2-4bd0-8cab-31343ecab343",
+      "query_preview": "Hello! How can I help you today?",
+      "model_name": "gemini-2.5-flash",
+      "input_tokens": 549,
+      "output_tokens": 9,
+      "total_tokens": 558,
+      "cached_tokens": 0,
+      "thoughts_tokens": 0,
+      "estimated_cost_usd": 4.387e-05
+    },
+    {
+      "record_id": "97089ab4",
+      "timestamp": "2026-12-04T14:57:14.258355+00:00",
+      "session_id": "49106dd0-82f2-4bd0-8cab-31343ecab343",
+      "query_preview": "\u00a1Hola! Estoy muy bien, gracias por preguntar. \u00bfY t\u00fa, qu\u00e9 tal...",
+      "model_name": "gemini-2.5-flash",
+      "input_tokens": 563,
+      "output_tokens": 26,
+      "total_tokens": 589,
+      "cached_tokens": 0,
+      "thoughts_tokens": 0,
+      "estimated_cost_usd": 5.003e-05
+    },
+    {
+      "record_id": "a07be5e0",
+      "timestamp": "2026-12-04T14:58:47.083871+00:00",
+      "session_id": "661ee454-2d01-40f8-9863-0fcb76d80872",
+      "query_preview": "Hello! How can I help you today?",
+      "model_name": "gemini-2.5-flash",
+      "input_tokens": 549,
+      "output_tokens": 9,
+      "total_tokens": 558,
+      "cached_tokens": 0,
+      "thoughts_tokens": 0,
+      "estimated_cost_usd": 4.387e-05
+    },
+    {
+      "record_id": "cc100c18",
+      "timestamp": "2026-12-04T14:59:07.610842+00:00",
+      "session_id": "661ee454-2d01-40f8-9863-0fcb76d80872",
+      "query_preview": "\u00a1Hola! Estoy muy bien, gracias por preguntar. \u00bfY t\u00fa, qu\u00e9 tal...",
+      "model_name": "gemini-2.5-flash",
+      "input_tokens": 563,
+      "output_tokens": 26,
+      "total_tokens": 589,
+      "cached_tokens": 0,
+      "thoughts_tokens": 0,
+      "estimated_cost_usd": 5.003e-05
+    },
+    {
+      "record_id": "cecfce3d",
+      "timestamp": "2026-12-04T14:59:31.586615+00:00",
+      "session_id": "661ee454-2d01-40f8-9863-0fcb76d80872",
+      "query_preview": "",
+      "model_name": "gemini-2.5-flash",
+      "input_tokens": 595,
+      "output_tokens": 12,
+      "total_tokens": 607,
+      "cached_tokens": 0,
+      "thoughts_tokens": 0,
+      "estimated_cost_usd": 4.822e-05
+    },
+    {
+      "record_id": "41dd7bc5",
+      "timestamp": "2026-12-04T14:59:32.162426+00:00",
+      "session_id": "661ee454-2d01-40f8-9863-0fcb76d80872",
+      "query_preview": "Aqu\u00ed tienes las m\u00e9tricas de uso de tokens para esta sesi\u00f3n:",
+      "model_name": "gemini-2.5-flash",
+      "input_tokens": 1000,
+      "output_tokens": 13,
+      "total_tokens": 1013,
+      "cached_tokens": 0,
+      "thoughts_tokens": 0,
+      "estimated_cost_usd": 7.89e-05
+    },
+    {
+      "record_id": "8dcefd9f",
+      "timestamp": "2026-12-04T15:00:22.209557+00:00",
+      "session_id": "661ee454-2d01-40f8-9863-0fcb76d80872",
+      "query_preview": "",
+      "model_name": "gemini-2.5-flash",
+      "input_tokens": 1018,
+      "output_tokens": 14,
+      "total_tokens": 1032,
+      "cached_tokens": 0,
+      "thoughts_tokens": 0,
+      "estimated_cost_usd": 8.055e-05
+    },
+    {
+      "record_id": "326bf476",
+      "timestamp": "2026-12-04T15:00:22.899979+00:00",
+      "session_id": "661ee454-2d01-40f8-9863-0fcb76d80872",
+      "query_preview": "Aqu\u00ed tienes el historial reciente de uso de tokens:",
+      "model_name": "gemini-2.5-flash",
+      "input_tokens": 1357,
+      "output_tokens": 10,
+      "total_tokens": 1367,
+      "cached_tokens": 0,
+      "thoughts_tokens": 0,
+      "estimated_cost_usd": 0.00010477
+    }
+  ]
+}

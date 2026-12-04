@@ -1,0 +1,20 @@
+[project]
+name = "token-monitoring-agent"
+version = "0.1.0"
+description = "ADK Agent with LLM Token Usage Metric Tracking (Input & Output Tokens) and ADK Web Support"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "google-adk>=2.13.0",
+    "google-genai>=2.10.0",
+    "pydantic>=2.10.0",
+    "python-dotenv>=1.2.0",
+    "httpx>=0.28.0",
+    "pytest>=9.1.1",
+    "tiktoken>=0.8.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
+
