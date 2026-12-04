@@ -1,0 +1,17 @@
+[project]
+name = "helpfulness"
+version = "0.1.0"
+description = "LLM Judge evaluation pattern for helpfulness and quality assessment"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "google-genai>=2.34.0",
+    "google-generativeai>=0.8.6",
+    "pyparsing>=3.3.3",
+    "pytest>=9.1.1",
+    "python-dotenv>=1.2.2",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
