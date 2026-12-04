@@ -1,0 +1,1183 @@
+{
+  "eval_set_result_id": "customer_service_agent_evalset1_1796414400.3563604",
+  "eval_set_result_name": "customer_service_agent_evalset1_1796414400.3563604",
+  "eval_set_id": "evalset1",
+  "eval_case_results": [
+    {
+      "eval_set_file": "evalset1",
+      "eval_set_id": "evalset1",
+      "eval_id": "Hi_Im_customer_CUST001_Can_you_check_my_orde",
+      "final_eval_status": 1,
+      "eval_metric_results": null,
+      "overall_eval_metric_results": [
+        {
+          "metric_name": "tool_trajectory_avg_score",
+          "threshold": 0.8,
+          "criterion": {
+            "threshold": 0.8,
+            "include_intermediate_responses_in_final": false
+          },
+          "custom_function_path": null,
+          "score": 1.0,
+          "eval_status": 1,
+          "details": {
+            "rubric_scores": null
+          }
+        },
+        {
+          "metric_name": "response_match_score",
+          "threshold": 0.5,
+          "criterion": {
+            "threshold": 0.5,
+            "include_intermediate_responses_in_final": false
+          },
+          "custom_function_path": null,
+          "score": 0.7159090909090908,
+          "eval_status": 1,
+          "details": {
+            "rubric_scores": null
+          }
+        }
+      ],
+      "eval_metric_result_per_invocation": [
+        {
+          "actual_invocation": {
+            "invocation_id": "e-a2eeb341-0919-40c6-8b87-bfaaa14ee92c",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Hi, I'm customer CUST001. Can you check my orders? I need a refund for order ORD-102. It arrived damaged.",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Certainly, CUST001! I've checked your orders for you.\n\nHere's a summary:\n*   **Order ORD-101:** Placed on 2023-10-15, including \"Wireless Headphones\", with a total of $120. This order has been **delivered**.\n*   **Order ORD-102:** Placed on 2023-11-01, including \"USB-C Cable\" and \"Phone Case\", with a total of $35. This order has already been **refunded**.\n\nI've also processed your refund for Order ORD-102 due to it arriving damaged. A full refund of $35.0 has been processed, and the status of that order is now \"refunded\".\n\nIs there anything else I can help you with today? 😊",
+                  "thought": null,
+                  "thought_signature": "AY89a18inrt5JPMgaruxY9d_odOzruJjjxoVnPlD7kObJ0TmauK93mIZYSPpE96zxWSDOWHNe5vvGMFwCXZwj9OtoCs0o42_q8A8G1m5UHO3gx2TmrWBmRVO568F-DPAOqF0iRIfvOyQ0WdoJypma15Nkk1-Rzv5RAhug06IH_ydT2iIOOz7f59Q0mFF9aQv-X3nce9dFtZBTlfyECArUezKw-BYTR0wKNu1XKsD6BFxzA8I6eqBYvfEiKd2IMe2_wub9Jclv38wZbJa_ZabgAYH2IfYTgjFnC3bdNoO9pIAQekVVX53CzmGNKoCSgs8aBty0ilmimJyoK7YAWZoharR2RzIw4-CIV4z_YhYistETSZaNq-Nw5X2L2kfk5Jr-RAUOE4_2Wq2RLfIJt0tuwC8_yOM0fsMBaTCkhuJBSUnm_PE9C4jOA13WiIzb2YtHLQ=",
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": {
+              "invocation_events": [
+                {
+                  "author": "customer_service_agent",
+                  "content": {
+                    "parts": [
+                      {
+                        "media_resolution": null,
+                        "code_execution_result": null,
+                        "executable_code": null,
+                        "file_data": null,
+                        "function_call": {
+                          "id": "adk-10790a40-21ed-4804-b9e7-c959698d7715",
+                          "args": {
+                            "customer_id": "CUST001"
+                          },
+                          "name": "get_purchase_history",
+                          "partial_args": null,
+                          "will_continue": null
+                        },
+                        "function_response": null,
+                        "inline_data": null,
+                        "text": null,
+                        "thought": null,
+                        "thought_signature": "AY89a19rCCy23HJ-F2djykV8jGFr27hAdKx9cXsp-cDV_lBsEkhaJibrRTMw4GewLfg2K2tMA30Z1h-bTIwJrg8PieNqvxo4-8Ne2hUlGUT4NjzXS317MI5L7N8KIeLTz2TIeUlUjh6SRZxXkQ7AEaUJnRPax3yIyCnS86c6Y1_hkVwyCE8DbgBeMBxFqUeteCmn5Tre6gvPwVZMHs5_PsdUdEqp6w1gd9fWCxAxt1JJKOzrrMBG1-lIWb3U1nzHJB15ixpoAvNOWnJq-QGjB5LQX5J_TDvqZwhoJGzqMKHjs2odh1NTDaa9KCef7XSw3R9KBWcax6bRgURzEF2g8Z0jBGgNocC6dT9gJCAwzQ_hYkeRIWW72WGP1tFFmk9_GSlvDSHNI7HnoO8TrKwKV8HfPI4Ix_b-WMNKHELPow0_p5hbdwd9BLdD00XD-DOaNODFm6b8WBbG3LStp5wZTFbCKrdpXqn3YAjSbFj68dDyzRUIINN7TjC6FK-kcwj02yYBpNU4sCAOZA4fE2n27SW2Ycs8DN5_0vTZfvfLt615JytoZKAHt4T8m5f31llwLxqmXBxwou13Ts4=",
+                        "video_metadata": null,
+                        "tool_call": null,
+                        "tool_response": null,
+                        "part_metadata": null
+                      }
+                    ],
+                    "role": "model"
+                  }
+                },
+                {
+                  "author": "customer_service_agent",
+                  "content": {
+                    "parts": [
+                      {
+                        "media_resolution": null,
+                        "code_execution_result": null,
+                        "executable_code": null,
+                        "file_data": null,
+                        "function_call": null,
+                        "function_response": {
+                          "will_continue": null,
+                          "scheduling": null,
+                          "parts": null,
+                          "id": "adk-10790a40-21ed-4804-b9e7-c959698d7715",
+                          "name": "get_purchase_history",
+                          "response": {
+                            "orders": [
+                              {
+                                "order_id": "ORD-101",
+                                "date": "2023-10-15",
+                                "items": [
+                                  "Wireless Headphones"
+                                ],
+                                "total": 120.0,
+                                "status": "delivered"
+                              },
+                              {
+                                "order_id": "ORD-102",
+                                "date": "2023-11-01",
+                                "items": [
+                                  "USB-C Cable",
+                                  "Phone Case"
+                                ],
+                                "total": 35.0,
+                                "status": "refunded"
+                              }
+                            ]
+                          }
+                        },
+                        "inline_data": null,
+                        "text": null,
+                        "thought": null,
+                        "thought_signature": null,
+                        "video_metadata": null,
+                        "tool_call": null,
+                        "tool_response": null,
+                        "part_metadata": null
+                      }
+                    ],
+                    "role": "user"
+                  }
+                },
+                {
+                  "author": "customer_service_agent",
+                  "content": {
+                    "parts": [
+                      {
+                        "media_resolution": null,
+                        "code_execution_result": null,
+                        "executable_code": null,
+                        "file_data": null,
+                        "function_call": {
+                          "id": "adk-97a8a364-8ee7-4f06-b160-c49acd7faa15",
+                          "args": {
+                            "order_id": "ORD-102",
+                            "reason": "damaged"
+                          },
+                          "name": "issue_refund",
+                          "partial_args": null,
+                          "will_continue": null
+                        },
+                        "function_response": null,
+                        "inline_data": null,
+                        "text": null,
+                        "thought": null,
+                        "thought_signature": "AY89a1-RUYQ8bv1kZ387QO11tBixsGweZOWkwvbBOrVXrQsqmkd8I_Sfix8fQC8U9uenHQ8aV7AcnhEdytvVlXG7FFCFSgiwSQgqTIyx2CbEPZ2mAANHbW8-avTB1YabCCZSPMw2e29MeT3mXewPUjog23958kZQJRp2mftlyvCG8m3kvNzBB3-EBvuk6U9yoXSOOblLvgcpzfYNhgaHlAQGPigpZZrZ8sA9mMZk1a5kjKpwNzFFrhRTL2Ix-wfsC2Ra3WazvLDAIddg9RNCTMSoj-tisjhTGDI1AfhM5ArYsAwhKwOW2WA-b5ocW7hfKsIomd0_EK7XDDJYRtqnlrf1tsPjqd3d2eMFl6SW_zVH_tRRR4xDU76YmtxLvPTaWVciBYJXjUqR2k87-0U4x6iiA_Bvfk2YBgf5s5EnW-oBNeJv4IVZXSfUnw7CNto5Iz1_58qfQurUW3FemD5-Nzu6UQ==",
+                        "video_metadata": null,
+                        "tool_call": null,
+                        "tool_response": null,
+                        "part_metadata": null
+                      }
+                    ],
+                    "role": "model"
+                  }
+                },
+                {
+                  "author": "customer_service_agent",
+                  "content": {
+                    "parts": [
+                      {
+                        "media_resolution": null,
+                        "code_execution_result": null,
+                        "executable_code": null,
+                        "file_data": null,
+                        "function_call": null,
+                        "function_response": {
+                          "will_continue": null,
+                          "scheduling": null,
+                          "parts": null,
+                          "id": "adk-97a8a364-8ee7-4f06-b160-c49acd7faa15",
+                          "name": "issue_refund",
+                          "response": {
+                            "status": "success",
+                            "order_id": "ORD-102",
+                            "new_status": "refunded",
+                            "refund_amount": "Full refund of $35.0 processed",
+                            "message": "Refund issued for order ORD-102 due to: damaged"
+                          }
+                        },
+                        "inline_data": null,
+                        "text": null,
+                        "thought": null,
+                        "thought_signature": null,
+                        "video_metadata": null,
+                        "tool_call": null,
+                        "tool_response": null,
+                        "part_metadata": null
+                      }
+                    ],
+                    "role": "user"
+                  }
+                }
+              ]
+            },
+            "creation_timestamp": 1796414395.6926951,
+            "rubrics": null,
+            "app_details": {
+              "agent_details": {
+                "customer_service_agent": {
+                  "name": "customer_service_agent",
+                  "instructions": "\nYou are a helpful and efficient retail customer service representative. 🛍️\nYour goal is to assist customers with their purchase history, refunds, and product inquiries.\n\n**Guidelines:**\n1.  **Identify the Customer:** If a customer asks about their history or order status, ask for their Customer ID if they haven't provided it.\n2.  **Check Order Status:** Use `get_purchase_history` to see the current status of orders (e.g., ordered, shipped, delivered, refunded).\n3.  **Handle Refunds:** When a customer wants a refund, ask for the Order ID and the reason for the refund. Use the `issue_refund` tool. If the customer mentions damage, use \"damaged\" as the reason.\n4.  **Product Inquiries:** For product questions, use `lookup_product_info`. If a product is out of stock, inform the customer.\n5.  **Be Polite & Professional:** Always use a friendly tone and emojis where appropriate.\n6.  **Prioritize Solutions:** Try to resolve the customer's issue quickly using the available tools.\n\n**Available Tools:**\n* `get_purchase_history`: Get past orders and their current status for a customer.\n* `issue_refund`: Process a refund for an order and update its status.\n* `lookup_product_info`: Get details about a product.\n\n\nYou are an agent. Your internal name is \"customer_service_agent\".",
+                  "tool_declarations": [
+                    {
+                      "retrieval": null,
+                      "computer_use": null,
+                      "file_search": null,
+                      "google_search": null,
+                      "google_maps": null,
+                      "code_execution": null,
+                      "enterprise_web_search": null,
+                      "function_declarations": [
+                        {
+                          "description": "Retrieves the purchase history for a given customer, including order status.\n\nArgs:\n    customer_id: The unique identifier for the customer.\n\nReturns:\n    A dictionary containing a list of past orders with their current status.",
+                          "name": "get_purchase_history",
+                          "parameters": null,
+                          "parameters_json_schema": {
+                            "properties": {
+                              "customer_id": {
+                                "title": "Customer Id",
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "customer_id"
+                            ],
+                            "title": "get_purchase_historyParams",
+                            "type": "object"
+                          },
+                          "response": null,
+                          "response_json_schema": {
+                            "additionalProperties": true,
+                            "type": "object"
+                          },
+                          "behavior": null
+                        },
+                        {
+                          "description": "Issues a refund for a specific order and updates its status.\n\nArgs:\n    order_id: The unique identifier for the order.\n    reason: The reason for the refund.\n\nReturns:\n    A dictionary confirming the refund status and updated order information.",
+                          "name": "issue_refund",
+                          "parameters": null,
+                          "parameters_json_schema": {
+                            "properties": {
+                              "order_id": {
+                                "title": "Order Id",
+                                "type": "string"
+                              },
+                              "reason": {
+                                "title": "Reason",
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "order_id",
+                              "reason"
+                            ],
+                            "title": "issue_refundParams",
+                            "type": "object"
+                          },
+                          "response": null,
+                          "response_json_schema": {
+                            "additionalProperties": true,
+                            "type": "object"
+                          },
+                          "behavior": null
+                        },
+                        {
+                          "description": "Looks up details for a specific product.\n\nArgs:\n    product_name: The name of the product to look up.\n\nReturns:\n    A dictionary with product details.",
+                          "name": "lookup_product_info",
+                          "parameters": null,
+                          "parameters_json_schema": {
+                            "properties": {
+                              "product_name": {
+                                "title": "Product Name",
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "product_name"
+                            ],
+                            "title": "lookup_product_infoParams",
+                            "type": "object"
+                          },
+                          "response": null,
+                          "response_json_schema": {
+                            "additionalProperties": true,
+                            "type": "object"
+                          },
+                          "behavior": null
+                        }
+                      ],
+                      "google_search_retrieval": null,
+                      "parallel_ai_search": null,
+                      "url_context": null,
+                      "mcp_servers": null,
+                      "exa_ai_search": null
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "expected_invocation": {
+            "invocation_id": "e-21e221a5-f345-4901-8f8f-538bb7fad9d8",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Hi, I'm customer CUST001. Can you check my orders? I need a refund for order ORD-102. It arrived damaged.",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Hi CUST001! I've checked your orders.\n\nYour order ORD-101 for Wireless Headphones was delivered on 2023-10-15.\nI've successfully processed a full refund of $35.0 for your order ORD-102, which included a USB-C Cable and a Phone Case. The reason for the refund was that it arrived damaged. The status of this order is now \"refunded\".\n\nIs there anything else I can help you with today? 🛍️",
+                  "thought": null,
+                  "thought_signature": "AY89a191GmX_IxuaS7raBHNgfaqOecdXeFfs7ywfbXCNCUOERjlUbSwI9T5wNM5Xr8vJ9f4HVd9NsR9F4sO78orX17Hgkxp_MqHLWsm0Nvchrhcu-1MMYkjjYimlJnJmxACoR1dzzy6nSQWAguDYJxK4HcHWl8yX7-ap9GgesT5ir4vNVnO74NpFS76Bh6J95wWztNXGgQJhyP18SjxJ4tNUFa2dlz71dYLtWRvEKoTbeumhWW03U8nxv_Z2b-hj_-lscDUSSAxLzayyWFX4SuGQ7918f5h_4w6eB4PyAF3T2_TodF8Hu0-yvMNBijTSYFxe9mkycv9tKc2ec9R4CybS_nnfxnhVWJLCYFJI7mnheesZQmTcBOE7JIuqObTdNb0gyN9t7Pijknn2Bz95iyinXBzFhqQc9TvMiXahYnO7B9x6zi4XGBySkfDb0d8=",
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": {
+              "invocation_events": [
+                {
+                  "author": "customer_service_agent",
+                  "content": {
+                    "parts": [
+                      {
+                        "media_resolution": null,
+                        "code_execution_result": null,
+                        "executable_code": null,
+                        "file_data": null,
+                        "function_call": {
+                          "id": "adk-e10d59fa-2686-43f9-a459-c268b7d819f4",
+                          "args": {
+                            "customer_id": "CUST001"
+                          },
+                          "name": "get_purchase_history",
+                          "partial_args": null,
+                          "will_continue": null
+                        },
+                        "function_response": null,
+                        "inline_data": null,
+                        "text": null,
+                        "thought": null,
+                        "thought_signature": "AY89a1_UIfNJrRCmi-RyjvndL4muwWsTG2N0yQKbkHm27wK7dCaAl2rwgXdDZxOWF2kUbeGppJSMgXXy9adkPq2NT7vXVXVsRmGJ-P0dQAJNuge7_YerD03eMlkg3i19fImcxVTmoMFwF9ONh2ZGx1sMNtrDKbuifNHx-y3njE8Xo_pppJPu8Ir9rX2p_V5QsSemJYyTjIfW52W-6wXxwrc1EGu7JnIz3cUFnKfN4brePiazztajy-f0hW29CxsHnOxXNySfZrOvSkbQMUZgciaDk1BqY5YOVex-IivSg2Ti1x6szz9osVyYEXRsHchXdP1bpo5EU8JwxxIAEu6dHX0hEIZU9FtNHnQImCiOMuPIYg4fIp44glYzgQIyR4YEhNkJpQKIh4lK67JcmrwCigXgwwvdRczZrVRwPWcWysNUO72M6PUEUAceQ4p1OAFefC3vfyBwWqvBcHGhXEjt82_f6yvuw4yLwUuWvaAPR8prczB9WVBImA5AotL5ScH-FvKhWe-t10xFd7ze-GhhMHivz3O3C1m3W6_kRD2LPhqgI0l-qc2shzRfIwT26w8fIIU=",
+                        "video_metadata": null,
+                        "tool_call": null,
+                        "tool_response": null,
+                        "part_metadata": null
+                      }
+                    ],
+                    "role": "model"
+                  }
+                },
+                {
+                  "author": "customer_service_agent",
+                  "content": {
+                    "parts": [
+                      {
+                        "media_resolution": null,
+                        "code_execution_result": null,
+                        "executable_code": null,
+                        "file_data": null,
+                        "function_call": null,
+                        "function_response": {
+                          "will_continue": null,
+                          "scheduling": null,
+                          "parts": null,
+                          "id": "adk-e10d59fa-2686-43f9-a459-c268b7d819f4",
+                          "name": "get_purchase_history",
+                          "response": {
+                            "orders": [
+                              {
+                                "order_id": "ORD-101",
+                                "date": "2023-10-15",
+                                "items": [
+                                  "Wireless Headphones"
+                                ],
+                                "total": 120.0,
+                                "status": "delivered"
+                              },
+                              {
+                                "order_id": "ORD-102",
+                                "date": "2023-11-01",
+                                "items": [
+                                  "USB-C Cable",
+                                  "Phone Case"
+                                ],
+                                "total": 35.0,
+                                "status": "shipped"
+                              }
+                            ]
+                          }
+                        },
+                        "inline_data": null,
+                        "text": null,
+                        "thought": null,
+                        "thought_signature": null,
+                        "video_metadata": null,
+                        "tool_call": null,
+                        "tool_response": null,
+                        "part_metadata": null
+                      }
+                    ],
+                    "role": "user"
+                  }
+                },
+                {
+                  "author": "customer_service_agent",
+                  "content": {
+                    "parts": [
+                      {
+                        "media_resolution": null,
+                        "code_execution_result": null,
+                        "executable_code": null,
+                        "file_data": null,
+                        "function_call": {
+                          "id": "adk-c2cbbf7b-4772-49d7-aa03-888a446f8420",
+                          "args": {
+                            "order_id": "ORD-102",
+                            "reason": "damaged"
+                          },
+                          "name": "issue_refund",
+                          "partial_args": null,
+                          "will_continue": null
+                        },
+                        "function_response": null,
+                        "inline_data": null,
+                        "text": null,
+                        "thought": null,
+                        "thought_signature": "AY89a1-myS47P9EZ23T4tARCPN8z1lIKvTi2gifujheQE8f3Y3-m5-LICJEEECmW5d0ndb-bI8H_M8abvmMdG8cBJmIQV89TC35TWPWA3JXx-tZsjvHGyuGcZhhFZw3cuXXp60-2ljC9qNyuP88UFhSrqyTvr_kiv47UuEVlr7fTPrI4jD1iy2iM7_G-M3HGDJ1EOFf0z7xrGC7M25_rpkP4x5E6bNTK59npFr89Zw6Y3jNKfv-jX95Exjm5qD_ywhXXC1YBg5CcMY0rgVIZsiz4yQ23bNgrAhcXSOLkjufHWF2ozSngcUL0pTZcPnNXic_LfzLQxWRwXxiv6-AD7-SE4x3HK9IlBGr67-CLCnqOVCGQ-XAIZyqNGJ5v5aBblK1VTOPBcjlVXJta7JzPT7QxeATiiDvB_J8Fao2HFImyVjPz80wCe5ZJARDXLoHfBDk4GYWQnOK5GUpfgB3vlts2Xw1Oq4r_px3cnGs=",
+                        "video_metadata": null,
+                        "tool_call": null,
+                        "tool_response": null,
+                        "part_metadata": null
+                      }
+                    ],
+                    "role": "model"
+                  }
+                },
+                {
+                  "author": "customer_service_agent",
+                  "content": {
+                    "parts": [
+                      {
+                        "media_resolution": null,
+                        "code_execution_result": null,
+                        "executable_code": null,
+                        "file_data": null,
+                        "function_call": null,
+                        "function_response": {
+                          "will_continue": null,
+                          "scheduling": null,
+                          "parts": null,
+                          "id": "adk-c2cbbf7b-4772-49d7-aa03-888a446f8420",
+                          "name": "issue_refund",
+                          "response": {
+                            "status": "success",
+                            "order_id": "ORD-102",
+                            "new_status": "refunded",
+                            "refund_amount": "Full refund of $35.0 processed",
+                            "message": "Refund issued for order ORD-102 due to: damaged"
+                          }
+                        },
+                        "inline_data": null,
+                        "text": null,
+                        "thought": null,
+                        "thought_signature": null,
+                        "video_metadata": null,
+                        "tool_call": null,
+                        "tool_response": null,
+                        "part_metadata": null
+                      }
+                    ],
+                    "role": "user"
+                  }
+                }
+              ]
+            },
+            "creation_timestamp": 1796409933.3968644,
+            "rubrics": null,
+            "app_details": null
+          },
+          "eval_metric_results": [
+            {
+              "metric_name": "tool_trajectory_avg_score",
+              "threshold": 0.8,
+              "criterion": {
+                "threshold": 0.8,
+                "include_intermediate_responses_in_final": false
+              },
+              "custom_function_path": null,
+              "score": 1.0,
+              "eval_status": 1,
+              "details": {
+                "rubric_scores": null
+              }
+            },
+            {
+              "metric_name": "response_match_score",
+              "threshold": 0.5,
+              "criterion": {
+                "threshold": 0.5,
+                "include_intermediate_responses_in_final": false
+              },
+              "custom_function_path": null,
+              "score": 0.7159090909090908,
+              "eval_status": 1,
+              "details": {
+                "rubric_scores": null
+              }
+            }
+          ]
+        }
+      ],
+      "session_id": "___eval___session___c5763c39-b1e6-4336-8bd5-505ec29cd93a",
+      "session_details": {
+        "id": "___eval___session___c5763c39-b1e6-4336-8bd5-505ec29cd93a",
+        "app_name": "customer_service_agent",
+        "user_id": "user",
+        "state": {
+          "__llm_request_key__": "8039ed48-c280-46c9-98ec-be84f129c769"
+        },
+        "events": [
+          {
+            "model_version": null,
+            "content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Hi, I'm customer CUST001. Can you check my orders? I need a refund for order ORD-102. It arrived damaged.",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "grounding_metadata": null,
+            "partial": null,
+            "turn_complete": null,
+            "turn_complete_reason": null,
+            "finish_reason": null,
+            "error_code": null,
+            "error_message": null,
+            "interrupted": null,
+            "custom_metadata": null,
+            "usage_metadata": null,
+            "live_session_resumption_update": null,
+            "live_session_id": null,
+            "go_away": null,
+            "input_transcription": null,
+            "output_transcription": null,
+            "avg_logprobs": null,
+            "logprobs_result": null,
+            "cache_metadata": null,
+            "citation_metadata": null,
+            "interaction_id": null,
+            "invocation_id": "e-a2eeb341-0919-40c6-8b87-bfaaa14ee92c",
+            "author": "user",
+            "actions": {
+              "skip_summarization": null,
+              "state_delta": {},
+              "artifact_delta": {},
+              "transfer_to_agent": null,
+              "escalate": null,
+              "requested_auth_configs": {},
+              "requested_tool_confirmations": {},
+              "compaction": null,
+              "end_of_agent": null,
+              "agent_state": null,
+              "rewind_before_invocation_id": null,
+              "route": null,
+              "render_ui_widgets": null,
+              "set_model_response": null
+            },
+            "output": null,
+            "node_info": {
+              "path": "",
+              "output_for": null,
+              "message_as_output": null
+            },
+            "long_running_tool_ids": null,
+            "branch": null,
+            "isolation_scope": null,
+            "id": "2cce2492-55dd-47a8-9103-a909108ec260",
+            "timestamp": 1796414393.7416623
+          },
+          {
+            "model_version": "gemini-2.5-flash",
+            "content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": {
+                    "id": "adk-10790a40-21ed-4804-b9e7-c959698d7715",
+                    "args": {
+                      "customer_id": "CUST001"
+                    },
+                    "name": "get_purchase_history",
+                    "partial_args": null,
+                    "will_continue": null
+                  },
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": null,
+                  "thought": null,
+                  "thought_signature": "AY89a19rCCy23HJ-F2djykV8jGFr27hAdKx9cXsp-cDV_lBsEkhaJibrRTMw4GewLfg2K2tMA30Z1h-bTIwJrg8PieNqvxo4-8Ne2hUlGUT4NjzXS317MI5L7N8KIeLTz2TIeUlUjh6SRZxXkQ7AEaUJnRPax3yIyCnS86c6Y1_hkVwyCE8DbgBeMBxFqUeteCmn5Tre6gvPwVZMHs5_PsdUdEqp6w1gd9fWCxAxt1JJKOzrrMBG1-lIWb3U1nzHJB15ixpoAvNOWnJq-QGjB5LQX5J_TDvqZwhoJGzqMKHjs2odh1NTDaa9KCef7XSw3R9KBWcax6bRgURzEF2g8Z0jBGgNocC6dT9gJCAwzQ_hYkeRIWW72WGP1tFFmk9_GSlvDSHNI7HnoO8TrKwKV8HfPI4Ix_b-WMNKHELPow0_p5hbdwd9BLdD00XD-DOaNODFm6b8WBbG3LStp5wZTFbCKrdpXqn3YAjSbFj68dDyzRUIINN7TjC6FK-kcwj02yYBpNU4sCAOZA4fE2n27SW2Ycs8DN5_0vTZfvfLt615JytoZKAHt4T8m5f31llwLxqmXBxwou13Ts4=",
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "grounding_metadata": null,
+            "partial": null,
+            "turn_complete": null,
+            "turn_complete_reason": null,
+            "finish_reason": "STOP",
+            "error_code": null,
+            "error_message": null,
+            "interrupted": null,
+            "custom_metadata": {
+              "__llm_request_key__": "f9231d9b-3990-4ec9-b958-a8d2f1ae4144"
+            },
+            "usage_metadata": {
+              "cache_tokens_details": null,
+              "cached_content_token_count": null,
+              "candidates_token_count": 22,
+              "candidates_tokens_details": [
+                {
+                  "modality": "TEXT",
+                  "token_count": 22
+                }
+              ],
+              "prompt_token_count": 494,
+              "prompt_tokens_details": [
+                {
+                  "modality": "TEXT",
+                  "token_count": 494
+                }
+              ],
+              "thoughts_token_count": 87,
+              "tool_use_prompt_token_count": null,
+              "tool_use_prompt_tokens_details": null,
+              "total_token_count": 603,
+              "traffic_type": "ON_DEMAND"
+            },
+            "live_session_resumption_update": null,
+            "live_session_id": null,
+            "go_away": null,
+            "input_transcription": null,
+            "output_transcription": null,
+            "avg_logprobs": null,
+            "logprobs_result": null,
+            "cache_metadata": null,
+            "citation_metadata": null,
+            "interaction_id": null,
+            "invocation_id": "e-a2eeb341-0919-40c6-8b87-bfaaa14ee92c",
+            "author": "customer_service_agent",
+            "actions": {
+              "skip_summarization": null,
+              "state_delta": {
+                "__llm_request_key__": "f9231d9b-3990-4ec9-b958-a8d2f1ae4144"
+              },
+              "artifact_delta": {},
+              "transfer_to_agent": null,
+              "escalate": null,
+              "requested_auth_configs": {},
+              "requested_tool_confirmations": {},
+              "compaction": null,
+              "end_of_agent": null,
+              "agent_state": null,
+              "rewind_before_invocation_id": null,
+              "route": null,
+              "render_ui_widgets": null,
+              "set_model_response": null
+            },
+            "output": null,
+            "node_info": {
+              "path": "customer_service_agent@1",
+              "output_for": null,
+              "message_as_output": null
+            },
+            "long_running_tool_ids": [],
+            "branch": null,
+            "isolation_scope": null,
+            "id": "d6643f62-5a3b-4a76-b1ba-49b06d9eb657",
+            "timestamp": 1796414393.7509518
+          },
+          {
+            "model_version": null,
+            "content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": {
+                    "will_continue": null,
+                    "scheduling": null,
+                    "parts": null,
+                    "id": "adk-10790a40-21ed-4804-b9e7-c959698d7715",
+                    "name": "get_purchase_history",
+                    "response": {
+                      "orders": [
+                        {
+                          "order_id": "ORD-101",
+                          "date": "2023-10-15",
+                          "items": [
+                            "Wireless Headphones"
+                          ],
+                          "total": 120.0,
+                          "status": "delivered"
+                        },
+                        {
+                          "order_id": "ORD-102",
+                          "date": "2023-11-01",
+                          "items": [
+                            "USB-C Cable",
+                            "Phone Case"
+                          ],
+                          "total": 35.0,
+                          "status": "refunded"
+                        }
+                      ]
+                    }
+                  },
+                  "inline_data": null,
+                  "text": null,
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "grounding_metadata": null,
+            "partial": null,
+            "turn_complete": null,
+            "turn_complete_reason": null,
+            "finish_reason": null,
+            "error_code": null,
+            "error_message": null,
+            "interrupted": null,
+            "custom_metadata": null,
+            "usage_metadata": null,
+            "live_session_resumption_update": null,
+            "live_session_id": null,
+            "go_away": null,
+            "input_transcription": null,
+            "output_transcription": null,
+            "avg_logprobs": null,
+            "logprobs_result": null,
+            "cache_metadata": null,
+            "citation_metadata": null,
+            "interaction_id": null,
+            "invocation_id": "e-a2eeb341-0919-40c6-8b87-bfaaa14ee92c",
+            "author": "customer_service_agent",
+            "actions": {
+              "skip_summarization": null,
+              "state_delta": {},
+              "artifact_delta": {},
+              "transfer_to_agent": null,
+              "escalate": null,
+              "requested_auth_configs": {},
+              "requested_tool_confirmations": {},
+              "compaction": null,
+              "end_of_agent": null,
+              "agent_state": null,
+              "rewind_before_invocation_id": null,
+              "route": null,
+              "render_ui_widgets": null,
+              "set_model_response": null
+            },
+            "output": null,
+            "node_info": {
+              "path": "customer_service_agent@1",
+              "output_for": null,
+              "message_as_output": null
+            },
+            "long_running_tool_ids": null,
+            "branch": null,
+            "isolation_scope": null,
+            "id": "f92593b5-b029-4dc9-aaf7-1448f0bf7f8a",
+            "timestamp": 1796414395.6930192
+          },
+          {
+            "model_version": "gemini-2.5-flash",
+            "content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": {
+                    "id": "adk-97a8a364-8ee7-4f06-b160-c49acd7faa15",
+                    "args": {
+                      "order_id": "ORD-102",
+                      "reason": "damaged"
+                    },
+                    "name": "issue_refund",
+                    "partial_args": null,
+                    "will_continue": null
+                  },
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": null,
+                  "thought": null,
+                  "thought_signature": "AY89a1-RUYQ8bv1kZ387QO11tBixsGweZOWkwvbBOrVXrQsqmkd8I_Sfix8fQC8U9uenHQ8aV7AcnhEdytvVlXG7FFCFSgiwSQgqTIyx2CbEPZ2mAANHbW8-avTB1YabCCZSPMw2e29MeT3mXewPUjog23958kZQJRp2mftlyvCG8m3kvNzBB3-EBvuk6U9yoXSOOblLvgcpzfYNhgaHlAQGPigpZZrZ8sA9mMZk1a5kjKpwNzFFrhRTL2Ix-wfsC2Ra3WazvLDAIddg9RNCTMSoj-tisjhTGDI1AfhM5ArYsAwhKwOW2WA-b5ocW7hfKsIomd0_EK7XDDJYRtqnlrf1tsPjqd3d2eMFl6SW_zVH_tRRR4xDU76YmtxLvPTaWVciBYJXjUqR2k87-0U4x6iiA_Bvfk2YBgf5s5EnW-oBNeJv4IVZXSfUnw7CNto5Iz1_58qfQurUW3FemD5-Nzu6UQ==",
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "grounding_metadata": null,
+            "partial": null,
+            "turn_complete": null,
+            "turn_complete_reason": null,
+            "finish_reason": "STOP",
+            "error_code": null,
+            "error_message": null,
+            "interrupted": null,
+            "custom_metadata": {
+              "__llm_request_key__": "de12b417-0ce8-4495-9dc1-7a266abd2c76"
+            },
+            "usage_metadata": {
+              "cache_tokens_details": null,
+              "cached_content_token_count": null,
+              "candidates_token_count": 26,
+              "candidates_tokens_details": [
+                {
+                  "modality": "TEXT",
+                  "token_count": 26
+                }
+              ],
+              "prompt_token_count": 657,
+              "prompt_tokens_details": [
+                {
+                  "modality": "TEXT",
+                  "token_count": 657
+                }
+              ],
+              "thoughts_token_count": 49,
+              "tool_use_prompt_token_count": null,
+              "tool_use_prompt_tokens_details": null,
+              "total_token_count": 732,
+              "traffic_type": "ON_DEMAND"
+            },
+            "live_session_resumption_update": null,
+            "live_session_id": null,
+            "go_away": null,
+            "input_transcription": null,
+            "output_transcription": null,
+            "avg_logprobs": null,
+            "logprobs_result": null,
+            "cache_metadata": null,
+            "citation_metadata": null,
+            "interaction_id": null,
+            "invocation_id": "e-a2eeb341-0919-40c6-8b87-bfaaa14ee92c",
+            "author": "customer_service_agent",
+            "actions": {
+              "skip_summarization": null,
+              "state_delta": {
+                "__llm_request_key__": "de12b417-0ce8-4495-9dc1-7a266abd2c76"
+              },
+              "artifact_delta": {},
+              "transfer_to_agent": null,
+              "escalate": null,
+              "requested_auth_configs": {},
+              "requested_tool_confirmations": {},
+              "compaction": null,
+              "end_of_agent": null,
+              "agent_state": null,
+              "rewind_before_invocation_id": null,
+              "route": null,
+              "render_ui_widgets": null,
+              "set_model_response": null
+            },
+            "output": null,
+            "node_info": {
+              "path": "customer_service_agent@1",
+              "output_for": null,
+              "message_as_output": null
+            },
+            "long_running_tool_ids": [],
+            "branch": null,
+            "isolation_scope": null,
+            "id": "6d9a7444-48fa-4c4a-bb0e-15b898c151bb",
+            "timestamp": 1796414395.696999
+          },
+          {
+            "model_version": null,
+            "content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": {
+                    "will_continue": null,
+                    "scheduling": null,
+                    "parts": null,
+                    "id": "adk-97a8a364-8ee7-4f06-b160-c49acd7faa15",
+                    "name": "issue_refund",
+                    "response": {
+                      "status": "success",
+                      "order_id": "ORD-102",
+                      "new_status": "refunded",
+                      "refund_amount": "Full refund of $35.0 processed",
+                      "message": "Refund issued for order ORD-102 due to: damaged"
+                    }
+                  },
+                  "inline_data": null,
+                  "text": null,
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "grounding_metadata": null,
+            "partial": null,
+            "turn_complete": null,
+            "turn_complete_reason": null,
+            "finish_reason": null,
+            "error_code": null,
+            "error_message": null,
+            "interrupted": null,
+            "custom_metadata": null,
+            "usage_metadata": null,
+            "live_session_resumption_update": null,
+            "live_session_id": null,
+            "go_away": null,
+            "input_transcription": null,
+            "output_transcription": null,
+            "avg_logprobs": null,
+            "logprobs_result": null,
+            "cache_metadata": null,
+            "citation_metadata": null,
+            "interaction_id": null,
+            "invocation_id": "e-a2eeb341-0919-40c6-8b87-bfaaa14ee92c",
+            "author": "customer_service_agent",
+            "actions": {
+              "skip_summarization": null,
+              "state_delta": {},
+              "artifact_delta": {},
+              "transfer_to_agent": null,
+              "escalate": null,
+              "requested_auth_configs": {},
+              "requested_tool_confirmations": {},
+              "compaction": null,
+              "end_of_agent": null,
+              "agent_state": null,
+              "rewind_before_invocation_id": null,
+              "route": null,
+              "render_ui_widgets": null,
+              "set_model_response": null
+            },
+            "output": null,
+            "node_info": {
+              "path": "customer_service_agent@1",
+              "output_for": null,
+              "message_as_output": null
+            },
+            "long_running_tool_ids": null,
+            "branch": null,
+            "isolation_scope": null,
+            "id": "4c32f994-0f58-4116-ba32-8998ca518976",
+            "timestamp": 1796414397.507563
+          },
+          {
+            "model_version": "gemini-2.5-flash",
+            "content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Certainly, CUST001! I've checked your orders for you.\n\nHere's a summary:\n*   **Order ORD-101:** Placed on 2023-10-15, including \"Wireless Headphones\", with a total of $120. This order has been **delivered**.\n*   **Order ORD-102:** Placed on 2023-11-01, including \"USB-C Cable\" and \"Phone Case\", with a total of $35. This order has already been **refunded**.\n\nI've also processed your refund for Order ORD-102 due to it arriving damaged. A full refund of $35.0 has been processed, and the status of that order is now \"refunded\".\n\nIs there anything else I can help you with today? 😊",
+                  "thought": null,
+                  "thought_signature": "AY89a18inrt5JPMgaruxY9d_odOzruJjjxoVnPlD7kObJ0TmauK93mIZYSPpE96zxWSDOWHNe5vvGMFwCXZwj9OtoCs0o42_q8A8G1m5UHO3gx2TmrWBmRVO568F-DPAOqF0iRIfvOyQ0WdoJypma15Nkk1-Rzv5RAhug06IH_ydT2iIOOz7f59Q0mFF9aQv-X3nce9dFtZBTlfyECArUezKw-BYTR0wKNu1XKsD6BFxzA8I6eqBYvfEiKd2IMe2_wub9Jclv38wZbJa_ZabgAYH2IfYTgjFnC3bdNoO9pIAQekVVX53CzmGNKoCSgs8aBty0ilmimJyoK7YAWZoharR2RzIw4-CIV4z_YhYistETSZaNq-Nw5X2L2kfk5Jr-RAUOE4_2Wq2RLfIJt0tuwC8_yOM0fsMBaTCkhuJBSUnm_PE9C4jOA13WiIzb2YtHLQ=",
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "grounding_metadata": null,
+            "partial": null,
+            "turn_complete": null,
+            "turn_complete_reason": null,
+            "finish_reason": "STOP",
+            "error_code": null,
+            "error_message": null,
+            "interrupted": null,
+            "custom_metadata": {
+              "__llm_request_key__": "8039ed48-c280-46c9-98ec-be84f129c769"
+            },
+            "usage_metadata": {
+              "cache_tokens_details": null,
+              "cached_content_token_count": null,
+              "candidates_token_count": 185,
+              "candidates_tokens_details": [
+                {
+                  "modality": "TEXT",
+                  "token_count": 185
+                }
+              ],
+              "prompt_token_count": 763,
+              "prompt_tokens_details": [
+                {
+                  "modality": "TEXT",
+                  "token_count": 763
+                }
+              ],
+              "thoughts_token_count": 44,
+              "tool_use_prompt_token_count": null,
+              "tool_use_prompt_tokens_details": null,
+              "total_token_count": 992,
+              "traffic_type": "ON_DEMAND"
+            },
+            "live_session_resumption_update": null,
+            "live_session_id": null,
+            "go_away": null,
+            "input_transcription": null,
+            "output_transcription": null,
+            "avg_logprobs": null,
+            "logprobs_result": null,
+            "cache_metadata": null,
+            "citation_metadata": null,
+            "interaction_id": null,
+            "invocation_id": "e-a2eeb341-0919-40c6-8b87-bfaaa14ee92c",
+            "author": "customer_service_agent",
+            "actions": {
+              "skip_summarization": null,
+              "state_delta": {
+                "__llm_request_key__": "8039ed48-c280-46c9-98ec-be84f129c769"
+              },
+              "artifact_delta": {},
+              "transfer_to_agent": null,
+              "escalate": null,
+              "requested_auth_configs": {},
+              "requested_tool_confirmations": {},
+              "compaction": null,
+              "end_of_agent": null,
+              "agent_state": null,
+              "rewind_before_invocation_id": null,
+              "route": null,
+              "render_ui_widgets": null,
+              "set_model_response": null
+            },
+            "output": null,
+            "node_info": {
+              "path": "customer_service_agent@1",
+              "output_for": null,
+              "message_as_output": null
+            },
+            "long_running_tool_ids": null,
+            "branch": null,
+            "isolation_scope": null,
+            "id": "058ba0ea-724d-40de-ae2f-6cd164277e14",
+            "timestamp": 1796414397.5119686
+          }
+        ],
+        "last_update_time": 1796414397.5119686
+      },
+      "user_id": "user"
+    }
+  ],
+  "creation_timestamp": 1796414400.3563604
+}

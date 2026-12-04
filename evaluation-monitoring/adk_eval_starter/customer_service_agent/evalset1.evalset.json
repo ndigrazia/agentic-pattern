@@ -1,0 +1,137 @@
+{
+  "eval_set_id": "evalset1",
+  "name": "evalset1",
+  "eval_cases": [
+    {
+      "eval_id": "Hi_Im_customer_CUST001_Can_you_check_my_orde",
+      "conversation": [
+        {
+          "invocation_id": "e-21e221a5-f345-4901-8f8f-538bb7fad9d8",
+          "user_content": {
+            "parts": [
+              {
+                "text": "Hi, I'm customer CUST001. Can you check my orders? I need a refund for order ORD-102. It arrived damaged."
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "Hi CUST001! I've checked your orders.\n\nYour order ORD-101 for Wireless Headphones was delivered on 2023-10-15.\nI've successfully processed a full refund of $35.0 for your order ORD-102, which included a USB-C Cable and a Phone Case. The reason for the refund was that it arrived damaged. The status of this order is now \"refunded\".\n\nIs there anything else I can help you with today? 🛍️",
+                "thought_signature": "AY89a191GmX_IxuaS7raBHNgfaqOecdXeFfs7ywfbXCNCUOERjlUbSwI9T5wNM5Xr8vJ9f4HVd9NsR9F4sO78orX17Hgkxp_MqHLWsm0Nvchrhcu-1MMYkjjYimlJnJmxACoR1dzzy6nSQWAguDYJxK4HcHWl8yX7-ap9GgesT5ir4vNVnO74NpFS76Bh6J95wWztNXGgQJhyP18SjxJ4tNUFa2dlz71dYLtWRvEKoTbeumhWW03U8nxv_Z2b-hj_-lscDUSSAxLzayyWFX4SuGQ7918f5h_4w6eB4PyAF3T2_TodF8Hu0-yvMNBijTSYFxe9mkycv9tKc2ec9R4CybS_nnfxnhVWJLCYFJI7mnheesZQmTcBOE7JIuqObTdNb0gyN9t7Pijknn2Bz95iyinXBzFhqQc9TvMiXahYnO7B9x6zi4XGBySkfDb0d8="
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {
+            "invocation_events": [
+              {
+                "author": "customer_service_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_call": {
+                        "id": "adk-e10d59fa-2686-43f9-a459-c268b7d819f4",
+                        "args": {
+                          "customer_id": "CUST001"
+                        },
+                        "name": "get_purchase_history"
+                      },
+                      "thought_signature": "AY89a1_UIfNJrRCmi-RyjvndL4muwWsTG2N0yQKbkHm27wK7dCaAl2rwgXdDZxOWF2kUbeGppJSMgXXy9adkPq2NT7vXVXVsRmGJ-P0dQAJNuge7_YerD03eMlkg3i19fImcxVTmoMFwF9ONh2ZGx1sMNtrDKbuifNHx-y3njE8Xo_pppJPu8Ir9rX2p_V5QsSemJYyTjIfW52W-6wXxwrc1EGu7JnIz3cUFnKfN4brePiazztajy-f0hW29CxsHnOxXNySfZrOvSkbQMUZgciaDk1BqY5YOVex-IivSg2Ti1x6szz9osVyYEXRsHchXdP1bpo5EU8JwxxIAEu6dHX0hEIZU9FtNHnQImCiOMuPIYg4fIp44glYzgQIyR4YEhNkJpQKIh4lK67JcmrwCigXgwwvdRczZrVRwPWcWysNUO72M6PUEUAceQ4p1OAFefC3vfyBwWqvBcHGhXEjt82_f6yvuw4yLwUuWvaAPR8prczB9WVBImA5AotL5ScH-FvKhWe-t10xFd7ze-GhhMHivz3O3C1m3W6_kRD2LPhqgI0l-qc2shzRfIwT26w8fIIU="
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "customer_service_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_response": {
+                        "id": "adk-e10d59fa-2686-43f9-a459-c268b7d819f4",
+                        "name": "get_purchase_history",
+                        "response": {
+                          "orders": [
+                            {
+                              "order_id": "ORD-101",
+                              "date": "2023-10-15",
+                              "items": [
+                                "Wireless Headphones"
+                              ],
+                              "total": 120.0,
+                              "status": "delivered"
+                            },
+                            {
+                              "order_id": "ORD-102",
+                              "date": "2023-11-01",
+                              "items": [
+                                "USB-C Cable",
+                                "Phone Case"
+                              ],
+                              "total": 35.0,
+                              "status": "shipped"
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  ],
+                  "role": "user"
+                }
+              },
+              {
+                "author": "customer_service_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_call": {
+                        "id": "adk-c2cbbf7b-4772-49d7-aa03-888a446f8420",
+                        "args": {
+                          "order_id": "ORD-102",
+                          "reason": "damaged"
+                        },
+                        "name": "issue_refund"
+                      },
+                      "thought_signature": "AY89a1-myS47P9EZ23T4tARCPN8z1lIKvTi2gifujheQE8f3Y3-m5-LICJEEECmW5d0ndb-bI8H_M8abvmMdG8cBJmIQV89TC35TWPWA3JXx-tZsjvHGyuGcZhhFZw3cuXXp60-2ljC9qNyuP88UFhSrqyTvr_kiv47UuEVlr7fTPrI4jD1iy2iM7_G-M3HGDJ1EOFf0z7xrGC7M25_rpkP4x5E6bNTK59npFr89Zw6Y3jNKfv-jX95Exjm5qD_ywhXXC1YBg5CcMY0rgVIZsiz4yQ23bNgrAhcXSOLkjufHWF2ozSngcUL0pTZcPnNXic_LfzLQxWRwXxiv6-AD7-SE4x3HK9IlBGr67-CLCnqOVCGQ-XAIZyqNGJ5v5aBblK1VTOPBcjlVXJta7JzPT7QxeATiiDvB_J8Fao2HFImyVjPz80wCe5ZJARDXLoHfBDk4GYWQnOK5GUpfgB3vlts2Xw1Oq4r_px3cnGs="
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "customer_service_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_response": {
+                        "id": "adk-c2cbbf7b-4772-49d7-aa03-888a446f8420",
+                        "name": "issue_refund",
+                        "response": {
+                          "status": "success",
+                          "order_id": "ORD-102",
+                          "new_status": "refunded",
+                          "refund_amount": "Full refund of $35.0 processed",
+                          "message": "Refund issued for order ORD-102 due to: damaged"
+                        }
+                      }
+                    }
+                  ],
+                  "role": "user"
+                }
+              }
+            ]
+          },
+          "creation_timestamp": 1796409933.3968644
+        }
+      ],
+      "session_input": {
+        "app_name": "customer_service_agent",
+        "user_id": "user"
+      },
+      "creation_timestamp": 1796410643.83215
+    }
+  ],
+  "creation_timestamp": 1796410595.3318882
+}

@@ -1,0 +1,8 @@
+.env
+.venv
+*.lock
+!uv.lock
+__pycache__/
+*.pyc
+.DS_Store
+*.db
